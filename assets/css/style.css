@@ -1,0 +1,278 @@
+*{
+    padding: 0;
+    margin: 0;
+    box-sizing: border-box;
+}
+
+.hero-section{
+    background: linear-gradient(rgb(218, 53, 47, 0.5)), url('../img/bg-img.jpg');
+    background-repeat: no-repeat;
+    background-position: center;
+    padding: 45px 0 65px;
+    overflow: hidden;
+    background-attachment: fixed;
+    /* background-size: cover; */
+    background-size: 100% 100%;
+}
+
+.hero-section header{
+    margin-bottom: 140px;
+}
+
+
+
+nav .navbar{
+    padding-top: 10px;
+}
+
+nav .navbar li{
+    display: inline-block;
+    margin-left: 10px;
+}
+
+nav .navbar li a{
+    color: white;
+    padding: 10px;
+    font-weight: 400;
+    font-size:16px;
+    text-transform: uppercase;
+    position: relative;
+}
+
+nav .navbar li a::after{
+    content: '';
+    background-color: white;
+    height: 3px;
+    width: 0;
+    position: absolute;
+    left: 0;
+    bottom: 0;
+    transition: all 0.7s linear;
+}
+
+nav .navbar li a:hover::after{
+    width: 100%;
+}
+
+.hero-info h2{
+    font-size: 52px;
+    font-weight: bold;
+    color: white;
+    text-transform: uppercase;
+    margin-bottom: 60px;
+    
+}
+
+.hero-info p{
+    font-size: 36px;
+    font-weight: 400;
+    color: white;
+    margin-bottom: 55px;
+}
+
+.hero-info a{
+    font-size: 18px;
+    font-weight: bold;
+    color: white;
+    text-transform: uppercase;
+    background-color: #282828;
+    padding: 15px 65px 15px 35px;
+    border-radius: 40px;
+}
+
+.hero-info i{
+    font-size: 45px;
+    margin-right: 25px;
+    vertical-align: middle;
+}
+
+.mobile-img{
+  position: relative;
+}
+
+.mobile-img img{
+    position: absolute;
+    right: 20px;
+    top: -45px;
+    width: 75%;
+}
+
+/* .....................hero-section end ..................... */
+
+.app-features{
+    padding: 85px 0 110px;
+}
+
+.app-features h2{
+    font-size: 52px;
+    font-weight: bold;
+    color: #8a8a8a;
+    text-transform: uppercase;
+    margin-bottom: 45px;
+}
+
+.app-features p{
+    margin-bottom: 65px;
+    color: #3a3a3a;
+    font-size: 22px;
+    font-weight: 400;
+}
+
+.app-features .featuresInfo figure{
+  margin: 0 auto 35px;
+  width: 180px;
+  height: 180px;
+}
+
+.app-features .featuresInfo figure img{
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+}
+
+.app-features .featuresInfo h2{
+    font-size: 24px;
+    font-weight: bold;
+    text-transform: uppercase;
+    color: #1a1a1a;
+    margin-bottom: 45px;
+}
+
+.app-features .featuresInfo p{
+    font-size: 18px;
+    font-weight: 400;
+    color: #646464;
+}
+
+/* ...................app-features section end ............... */
+
+
+.chocolate-section{
+  padding: 195px 0 170px;
+  background: url('../img/rectangle.jpg');
+  background-repeat: no-repeat;
+  background-size: cover;
+  background-position: right;
+  background-attachment: fixed;
+}
+
+.chocolate-info h2{
+    font-size: 52px;
+    font-weight: bold;
+    color: white;
+    text-transform: uppercase;
+    margin-bottom: 55px;
+}
+
+.chocolate-info p{
+    font-size: 24px;
+    font-weight: 400;
+    color: #585858;
+    margin-bottom: 70px;
+}
+
+.chocolate-info a{
+    font-size: 15px;
+    font-weight: bold;
+    color: white;
+    background-color: #da332d;
+    padding: 20px 25px;
+    border-radius: 40px;
+
+}
+
+.footer-section{
+    padding: 120px 0 150px;
+    background-color: #2e2e38;
+    
+}
+
+.footer-section .footerLogo{
+    margin-bottom: 60px;
+}
+
+.footer-list h4{
+    margin-bottom: 25px;
+}
+
+.footer-section .footer-list .box{
+    width: 55px;
+    height: 45px;
+    background-color: #da332d;
+    display: inline-block;
+}
+
+.footer-section .footer-list .box-info{
+    display: inline-block;
+    margin-bottom: 25px;
+    margin-left: 20px;
+    padding-top: 5px;
+}
+
+.footer-section .footer-list .box-info p{
+    font-size: 15px;
+    font-weight: 400;
+    color: white;
+    text-transform: capitalize;
+}
+
+.footer-section .sedlex-part ul li{
+    font-size: 15px;
+    color: white;
+    font-weight: bold;
+    text-transform: capitalize;
+    padding-top: 5px;
+    margin-bottom: 44px;
+}
+
+.footer-section .sedlex-part  li p{
+    font-size: 11px;
+    font-weight: 400;
+    text-transform: lowercase;
+}
+
+.about-info p{
+    font-size: 15px;
+    font-weight: 400;
+    color: #fff;
+    font-style: italic;
+    width: 70%;
+}
+
+footer{
+    padding: 45px 0 35px;  
+}
+
+.footer-info-section p, .footer-info-section .social-icons{
+    display: inline-block;
+
+}
+
+.footer-info-section .social-icons{
+    vertical-align: middle;
+}
+
+.footer-info-section .social-icons a:first-child{
+    margin-left: 20px;
+}
+
+.footer-info-section .social-icons a{
+    margin-right: 40px;
+    height: 30px;
+    width: 30px;
+}
+
+.footer-info-section p{
+    color: #000;
+    font-size: 25px;
+    font-weight: 400;
+}
+
+.footer-info-section p span{
+    display: inline-block;
+    margin: 0 25px;
+}
+
+.footer-info-section p a{
+  color: #000;
+}
